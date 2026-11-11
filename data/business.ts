@@ -23,7 +23,7 @@ export const businessInfo = {
       phone: "209-449-6585",
       email: "delhifeed@gmail.com",
       hours: {
-        weekdays: "8:30 AM - 7:30 PM",
+        weekdays: "8:30 AM - 6:30 PM",
         saturday: "9:00 AM - 5:30 PM",
         sunday: "Closed",
       },
