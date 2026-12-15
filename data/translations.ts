@@ -15,9 +15,7 @@ export const translations = {
       "Your trusted neighborhood feed store. We provide pet supplies and premium animal feed!",
     browseProducts: "Browse Products",
     browseDelhiProducts: "Delhi Products",
-    browseDenairProducts: "Denair Products",
     exploreDelhiStore: "Explore Delhi Store",
-    exploreDenairStore: "Explore Denair Store",
     visitUsToday: "Visit Us Today",
 
     // Featured Categories
@@ -126,11 +124,7 @@ export const translations = {
     delhiProductsTitle: "Products at Our Delhi Store",
     delhiProductsDescription:
       "Browse the product categories available from our Delhi location.",
-    denairProductsTitle: "Products at Our Denair Store",
-    denairProductsDescription:
-      "Inventory can vary by location. Contact our Denair team for current products and availability.",
     viewDelhiProducts: "View Delhi Products",
-    viewDenairProducts: "View Denair Products",
     callForAvailability: "Message on WhatsApp for Availability",
     viewStoreDetails: "View Store Details",
 
@@ -140,11 +134,8 @@ export const translations = {
       "Choose your neighborhood store for location-specific products, directions, hours, and social updates.",
     chooseLocation: "Choose a Location",
     delhiLocationTitle: "Delhi Location",
-    denairLocationTitle: "Denair Location",
     delhiLocationDescription:
       "Visit our Delhi store for animal feed, pet care supplies, pest control, and friendly local expertise.",
-    denairLocationDescription:
-      "Visit our Denair store and contact the team for current products, availability, and local updates.",
     locationContact: "Store Information",
     locationProducts: "Products at This Location",
     followThisStore: "Follow This Store",
@@ -156,9 +147,6 @@ export const translations = {
     whatWeCarry: "What We Carry",
     weCarryProductsFor: "We carry products for:",
     askAboutAvailability: "Ask About Availability",
-    denairStockedBrands: "Always Stocked at Denair",
-    denairStockedBrandsDescription:
-      "Select feed brands we keep in stock year-round at our Denair location.",
     brandsWeCarry: "Brands We Carry",
     brandsDescription:
       "Trusted feed, animal health, grooming, and pet care brands available in our stores.",
@@ -240,7 +228,7 @@ export const translations = {
     quickLinks: "Quick Links",
     contactUs: "Contact Us",
     footerDescription:
-      "Delhi Feed and Supply and Denair Feed and Supply are your trusted local farm supply stores, proudly serving the agricultural community with quality products and expert advice.",
+      "Delhi Feed and Supply is your trusted local farm supply store, proudly serving the agricultural community with quality products and expert advice.",
 
     // Seasonal hours labels
     weekdays: "Monday - Friday",
@@ -263,9 +251,7 @@ export const translations = {
       "Su tienda local de confianza. Ofrecemos suministros para mascotas y alimento premium para animales!",
     browseProducts: "Ver Productos",
     browseDelhiProducts: "Productos de Delhi",
-    browseDenairProducts: "Productos de Denair",
     exploreDelhiStore: "Explorar Tienda de Delhi",
-    exploreDenairStore: "Explorar Tienda de Denair",
     visitUsToday: "Visítenos Hoy",
 
     whatWeOffer: "Lo Que Ofrecemos",
@@ -367,11 +353,7 @@ export const translations = {
     delhiProductsTitle: "Productos en Nuestra Tienda de Delhi",
     delhiProductsDescription:
       "Vea las categorías de productos disponibles en nuestra ubicación de Delhi.",
-    denairProductsTitle: "Productos en Nuestra Tienda de Denair",
-    denairProductsDescription:
-      "El inventario puede variar según la ubicación. Comuníquese con nuestro equipo de Denair para conocer los productos y su disponibilidad.",
     viewDelhiProducts: "Ver Productos de Delhi",
-    viewDenairProducts: "Ver Productos de Denair",
     callForAvailability: "Consulte Disponibilidad por WhatsApp",
     viewStoreDetails: "Ver Detalles de la Tienda",
 
@@ -380,11 +362,8 @@ export const translations = {
       "Elija su tienda local para ver productos, direcciones, horarios y redes sociales específicos de esa ubicación.",
     chooseLocation: "Elija una Ubicación",
     delhiLocationTitle: "Ubicación de Delhi",
-    denairLocationTitle: "Ubicación de Denair",
     delhiLocationDescription:
       "Visite nuestra tienda de Delhi para alimento para animales, suministros para mascotas, control de plagas y asesoría local.",
-    denairLocationDescription:
-      "Visite nuestra tienda de Denair y comuníquese con el equipo para conocer los productos, la disponibilidad y las novedades locales.",
     locationContact: "Información de la Tienda",
     locationProducts: "Productos en Esta Ubicación",
     followThisStore: "Siga Esta Tienda",
@@ -396,9 +375,6 @@ export const translations = {
     whatWeCarry: "Lo Que Ofrecemos",
     weCarryProductsFor: "Llevamos productos para:",
     askAboutAvailability: "Pregunte por Disponibilidad",
-    denairStockedBrands: "Siempre en Stock en Denair",
-    denairStockedBrandsDescription:
-      "Marcas selectas de alimento que mantenemos en stock todo el año en nuestra ubicación de Denair.",
     brandsWeCarry: "Marcas Que Ofrecemos",
     brandsDescription:
       "Marcas confiables de alimento, salud animal, cuidado y suministros para mascotas disponibles en nuestras tiendas.",
@@ -475,7 +451,7 @@ export const translations = {
     quickLinks: "Enlaces Rápidos",
     contactUs: "Contáctenos",
     footerDescription:
-      "Delhi Feed and Supply y Denair Feed and Supply son sus tiendas locales de confianza para suministros agrícolas, sirviendo con orgullo a la comunidad agrícola con productos de calidad y asesoría experta.",
+      "Delhi Feed and Supply es su tienda local de confianza para suministros agrícolas, sirviendo con orgullo a la comunidad agrícola con productos de calidad y asesoría experta.",
 
     weekdays: "Lunes - Viernes",
     saturday: "Sábado",

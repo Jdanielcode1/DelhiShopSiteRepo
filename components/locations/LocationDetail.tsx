@@ -7,19 +7,13 @@ import { businessInfo, siteUrl, whatsappUrl } from "@/data/business";
 import { StoreHours } from "@/components/ui/StoreHours";
 import { useLanguage } from "@/lib/LanguageContext";
 
-interface LocationDetailProps {
-  slug: "delhi" | "denair";
-}
+interface LocationDetailProps { slug: "delhi"; }
 
 export function LocationDetail({ slug }: LocationDetailProps) {
   const { t } = useLanguage();
   const location = businessInfo.addresses.find((item) => item.slug === slug)!;
-  const otherLocation = businessInfo.addresses.find((item) => item.slug !== slug)!;
-  const isDelhi = slug === "delhi";
-  const title = isDelhi ? t.delhiLocationTitle : t.denairLocationTitle;
-  const description = isDelhi
-    ? t.delhiLocationDescription
-    : t.denairLocationDescription;
+  const title = t.delhiLocationTitle;
+  const description = t.delhiLocationDescription;
   const socialLinks = Object.entries(location.social).filter(([, url]) => url);
   const fullAddress = `${location.street}, ${location.city}, ${location.state} ${location.zip}`;
   const mapQuery = encodeURIComponent(fullAddress);
@@ -50,14 +44,10 @@ export function LocationDetail({ slug }: LocationDetailProps) {
       <PageHero
         title={title}
         subtitle={description}
-        backgroundImage={
-          isDelhi
-            ? "/images/delhifrontnew.png"
-            : "/images/front_store_denair.png"
-        }
+        backgroundImage="/images/delhifrontnew.png"
       />
 
-      <CategoryGrid storeSlug={slug} />
+      <CategoryGrid />
 
       <Section variant="default" padding="xl">
         <Container>
@@ -156,25 +146,6 @@ export function LocationDetail({ slug }: LocationDetailProps) {
         </Container>
       </Section>
 
-      <Section variant="dark" padding="md">
-        <Container className="flex flex-col items-start justify-between gap-5 sm:flex-row sm:items-center">
-          <div>
-            <p className="text-sm uppercase tracking-[0.18em] text-secondary-300">
-              {t.otherLocation}
-            </p>
-            <Heading as="h2" size="md" className="mt-1 text-cream">
-              {otherLocation.label}
-            </Heading>
-          </div>
-          <Button
-            href={`/locations/${otherLocation.slug}`}
-            variant="secondary"
-            className="border-cream text-cream hover:bg-cream/10"
-          >
-            {t.viewStoreDetails}
-          </Button>
-        </Container>
-      </Section>
     </>
   );
 }

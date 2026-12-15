@@ -16,15 +16,10 @@ export function Header() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const pathname = usePathname();
   const { locale, t, toggleLocale } = useLanguage();
-  const isDenairPage =
-    pathname === "/locations/denair" || pathname.startsWith("/products/denair");
   const isDelhiProductPage =
     pathname.startsWith("/products/delhi") || pathname.startsWith("/products/animals");
-  const isStoreLocationPage =
-    pathname === "/locations/delhi" || pathname === "/locations/denair";
-  const headerBusinessName = isDenairPage
-    ? "Denair Feed and Supply"
-    : businessInfo.name;
+  const isStoreLocationPage = pathname === "/locations/delhi";
+  const headerBusinessName = businessInfo.name;
 
   useEffect(() => {
     const handleScroll = () => {
@@ -106,16 +101,7 @@ export function Header() {
                   >
                     {headerBusinessName}
                   </span>
-                  {!isStoreLocationPage && !isDenairPage && !isDelhiProductPage && (
-                    <span
-                      className={cn(
-                        "mt-1 font-heading text-lg font-bold leading-none transition-colors duration-300",
-                        "text-charcoal"
-                      )}
-                    >
-                      Denair Feed and Supply
-                    </span>
-                  )}
+                  {!isStoreLocationPage && !isDelhiProductPage && null}
                 </span>
               </Link>
 

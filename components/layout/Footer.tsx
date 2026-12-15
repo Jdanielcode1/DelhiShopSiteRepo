@@ -10,7 +10,7 @@ import { useLanguage } from "@/lib/LanguageContext";
 export function Footer() {
   const currentYear = new Date().getFullYear();
   const { locale, t } = useLanguage();
-  const footerBusinessName = "Delhi Feed and Supply & Denair Feed and Supply";
+  const footerBusinessName = "Delhi Feed and Supply";
   return (
     <footer className="bg-charcoal text-cream">
       <Container>

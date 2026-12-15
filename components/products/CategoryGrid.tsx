@@ -10,7 +10,6 @@ interface CategoryGridProps {
   sectionId?: string;
   title?: string;
   description?: string;
-  storeSlug?: "delhi" | "denair";
 }
 
 const brandLogos = [
@@ -51,16 +50,6 @@ const brandLogos = [
 
 const brandLogoRows = [brandLogos.slice(0, 11), brandLogos.slice(11, 22), brandLogos.slice(22)];
 
-const denairStockedBrands = [
-  { name: "Modesto Milling", image: "modesto-milling.jpg" },
-  { name: "Rival Show Feeds", image: "rival-show-feeds.jpg" },
-  { name: "Lindner Show Feeds", image: "lindner-show-feeds.png" },
-  { name: "StandAlone Feed", image: "standalone-feed.png" },
-  { name: "ShowMaker", image: "showmaker.png" },
-  { name: "Show-Rite", image: "show-rite.png" },
-  { name: "Essential Feeds", image: "essential-feeds.png" },
-] as const;
-
 const animalCutouts: Record<string, string> = {
   "poultry-game-birds": "/images/animal-cutouts/spanish-rooster.png",
   horses: "/images/animal-cutouts/kiger-mustang.png",
@@ -75,12 +64,9 @@ const animalCutouts: Record<string, string> = {
   "farm-barn": "/images/animal-cutouts/red-barn.png",
 };
 
-export function CategoryGrid({ sectionId, title, description, storeSlug = "delhi" }: CategoryGridProps) {
+export function CategoryGrid({ sectionId, title, description }: CategoryGridProps) {
   const { locale, t } = useLanguage();
-  const animalHref = (animalId: string) =>
-    storeSlug === "denair"
-      ? `/products/denair/animals/${animalId}`
-      : `/products/animals/${animalId}`;
+  const animalHref = (animalId: string) => `/products/animals/${animalId}`;
 
   return (
     <Section id={sectionId} variant="default" padding="xl" className="scroll-mt-24">
@@ -93,36 +79,6 @@ export function CategoryGrid({ sectionId, title, description, storeSlug = "delhi
         )}
 
         <div className="space-y-16">
-          {storeSlug === "denair" && (
-            <ScrollReveal>
-              <div>
-                <Heading as="h2" size="lg" className="mb-3 text-charcoal">
-                  {t.denairStockedBrands}
-                </Heading>
-                <p className="mb-6 max-w-3xl text-charcoal-light">
-                  {t.denairStockedBrandsDescription}
-                </p>
-                <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
-                  {denairStockedBrands.map((brand) => (
-                    <div
-                      key={brand.image}
-                      className="flex h-32 items-center justify-center rounded-sm border border-secondary-200 bg-white p-3 shadow-sm sm:h-36"
-                    >
-                      <Image
-                        src={`/images/denair-brands/${brand.image}`}
-                        alt={`${brand.name} logo`}
-                        width={1024}
-                        height={768}
-                        sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
-                        className="h-full w-full object-contain"
-                      />
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </ScrollReveal>
-          )}
-
           <ScrollReveal>
             <div>
               <Heading as="h2" size="lg" className="mb-3 text-charcoal">{t.brandsWeCarry}</Heading>

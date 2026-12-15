@@ -88,8 +88,8 @@ export function CustomFeedDetail({ feed }: CustomFeedDetailProps) {
             </span>
             <Heading as="h2" size="lg" className="mt-3 text-charcoal">
               {isSpanish
-                ? `Pregunte por ${feed.name} cerca de Delhi y Denair`
-                : `Ask About ${feed.name} Near Delhi and Denair`}
+                ? `Pregunte por ${feed.name} en Delhi`
+                : `Ask About ${feed.name} in Delhi`}
             </Heading>
             <p className="mx-auto mt-4 max-w-2xl text-charcoal-light">
               {isSpanish

@@ -33,26 +33,6 @@ export const businessInfo = {
         tiktok: "https://www.tiktok.com/@delhi_feedsupply",
       },
     },
-    {
-      slug: "denair",
-      label: "Denair",
-      street: "4448 Main St",
-      city: "Denair",
-      state: "CA",
-      zip: "95316",
-      country: "United States",
-      phone: "(209) 447-8447",
-      hours: {
-        weekdays: "9:00 AM - 5:30 PM",
-        saturday: "9:00 AM - 5:30 PM",
-        sunday: "Closed",
-      },
-      social: {
-        facebook: "https://www.facebook.com/p/Denair-feedSupply-61581701369918/",
-        instagram: "https://www.instagram.com/denair_feedsupply/",
-        tiktok: "https://www.tiktok.com/@denairfeed?_r=1&_t=ZT-99ewkjfHM7S",
-      },
-    },
   ],
   social: {
     facebook: "",

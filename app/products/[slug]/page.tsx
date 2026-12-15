@@ -22,8 +22,8 @@ export async function generateMetadata({ params }: ProductPageProps): Promise<Me
     return {};
   }
 
-  const title = `${feed.name} Feed – ${feed.weight} | Delhi & Denair, CA`;
-  const description = `${feed.name} is a ${feed.protein} crude protein custom feed in a ${feed.weight} bag. Contact Delhi Feed and Supply in Delhi or Denair, CA for availability.`;
+  const title = `${feed.name} Feed – ${feed.weight} | Delhi, CA`;
+  const description = `${feed.name} is a ${feed.protein} crude protein custom feed in a ${feed.weight} bag. Contact Delhi Feed and Supply in Delhi, CA for availability.`;
   const canonical = `${siteUrl}/products/${feed.slug}`;
 
   return {
@@ -36,7 +36,6 @@ export async function generateMetadata({ params }: ProductPageProps): Promise<Me
       "game bird feed",
       "poultry feed",
       "Delhi CA feed store",
-      "Denair CA feed store",
     ],
     alternates: { canonical },
     openGraph: {

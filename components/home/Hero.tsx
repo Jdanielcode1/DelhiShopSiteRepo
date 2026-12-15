@@ -7,8 +7,7 @@ import { useLanguage } from "@/lib/LanguageContext";
 
 export function Hero() {
   const { locale, t } = useLanguage();
-  const delhi = businessInfo.addresses.find((location) => location.slug === "delhi")!;
-  const denair = businessInfo.addresses.find((location) => location.slug === "denair")!;
+  const delhi = businessInfo.addresses[0];
 
   return (
     <section className="relative overflow-hidden bg-cream">
@@ -22,8 +21,6 @@ export function Hero() {
           <div className="mb-6 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-sm uppercase tracking-[0.2em] text-charcoal animate-fade-in md:text-base">
             <span>{t.welcomeTo}</span>
             <span className="whitespace-nowrap">Delhi Feed and Supply</span>
-            <span aria-hidden="true">&amp;</span>
-            <span className="whitespace-nowrap">Denair Feed and Supply</span>
           </div>
 
           <Heading
@@ -39,7 +36,7 @@ export function Hero() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 gap-6 text-left animate-fade-in-up delay-200 md:grid-cols-2">
+        <div className="mx-auto max-w-2xl text-left animate-fade-in-up delay-200">
           <article className="flex flex-col overflow-hidden rounded-sm border border-cream/20 bg-charcoal/70 shadow-2xl">
             <Image
               src="/images/delhifrontnew.png"
@@ -64,29 +61,6 @@ export function Hero() {
             </div>
           </article>
 
-          <article className="flex flex-col overflow-hidden rounded-sm border border-cream/20 bg-charcoal/70 shadow-2xl">
-            <Image
-              src="/images/front_store_denair.png"
-              alt="Denair Feed and Supply storefront"
-              width={2508}
-              height={1696}
-              priority
-              quality={85}
-              sizes="(min-width: 768px) 50vw, 100vw"
-              className="h-auto w-full"
-            />
-            <div className="flex flex-1 flex-col p-5 sm:flex-row sm:items-center sm:justify-between sm:gap-5">
-              <div className="mb-4 sm:mb-0">
-                <h2 className="text-xl text-cream">Denair</h2>
-                <p className="mt-1 text-sm text-cream/65">
-                  {denair.street}, {denair.city}
-                </p>
-              </div>
-              <Button href="/locations/denair" variant="primary">
-                {t.exploreDenairStore}
-              </Button>
-            </div>
-          </article>
         </div>
       </Container>
     </section>

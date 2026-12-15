@@ -6,12 +6,7 @@ import { Container, Heading, Section } from "@/components/ui";
 import { animalProductGroups } from "@/data/animalProducts";
 import { useLanguage } from "@/lib/LanguageContext";
 
-interface AnimalCategoryGalleryProps {
-  storeSlug?: "delhi" | "denair";
-}
-
-const animalImages: Record<"delhi" | "denair", Record<string, string>> = {
-  delhi: {
+const animalImages: Record<string, string> = {
     "poultry-game-birds": "/images/chickens.jpeg",
     horses: "/images/delhi-horses-hero.png",
     cattle: "/images/delhi-cattle-hero.png",
@@ -23,35 +18,19 @@ const animalImages: Record<"delhi" | "denair", Record<string, string>> = {
     "pet-birds": "/images/delhi-pet-birds-hero.png",
     "aquatic-pets": "/images/delhi-aquatic-pets-hero.png",
     "farm-barn": "/images/farm-barn-hero.png",
-  },
-  denair: {
-    "poultry-game-birds": "/images/denair-poultry-game-birds.png",
-    horses: "/images/denair-horses-hero.png",
-    cattle: "/images/denair-cattle-hero.png",
-    "goats-sheep": "/images/denair-goats-sheep-hero.png",
-    pigs: "/images/denair-pigs-hero.png",
-    dogs: "/images/denair-dogs-hero.png",
-    cats: "/images/denair-cats-hero.png",
-    rabbits: "/images/denair-rabbits-hero.png",
-    "pet-birds": "/images/denair-pet-birds-hero.png",
-    "aquatic-pets": "/images/denair-aquatic-pets-hero.png",
-    "farm-barn": "/images/farm-barn-hero.png",
-  },
 };
 
-export function AnimalCategoryGallery({ storeSlug = "delhi" }: AnimalCategoryGalleryProps) {
+export function AnimalCategoryGallery() {
   const { locale } = useLanguage();
-  const storeName = storeSlug === "denair" ? "Denair" : "Delhi";
-  const productsHref = storeSlug === "denair" ? "/products/denair" : "/products/delhi";
-  const animalHref = (animalId: string) =>
-    storeSlug === "denair" ? `/products/denair/animals/${animalId}` : `/products/animals/${animalId}`;
+  const productsHref = "/products/delhi";
+  const animalHref = (animalId: string) => `/products/animals/${animalId}`;
 
   return (
     <>
       <Section variant="cream" padding="md" className="pt-32 md:pt-36">
         <Container>
           <Link href={productsHref} className="font-semibold text-primary-700 hover:underline">
-            ← {locale === "es" ? `Productos de ${storeName}` : `${storeName} products`}
+            ← {locale === "es" ? "Productos de Delhi" : "Delhi products"}
           </Link>
           <div className="mt-10 max-w-3xl">
             <Heading as="h1" size="xl" className="text-charcoal">
@@ -78,7 +57,7 @@ export function AnimalCategoryGallery({ storeSlug = "delhi" }: AnimalCategoryGal
                   className="group relative isolate aspect-[16/9] overflow-hidden rounded-sm bg-charcoal shadow-sm transition hover:-translate-y-1 hover:shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 focus-visible:ring-offset-2"
                 >
                   <Image
-                    src={animalImages[storeSlug][group.id]}
+                    src={animalImages[group.id]}
                     alt={name}
                     fill
                     sizes="(min-width: 1280px) 33vw, (min-width: 640px) 50vw, 100vw"

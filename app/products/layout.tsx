@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { siteUrl } from "@/data/business";
 
-const title = "Choose a Store | Delhi Feed and Supply";
+const title = "Products | Delhi Feed and Supply";
 const description =
-  "Choose the Delhi or Denair store to view location-specific products and availability.";
+  "Browse products and availability at Delhi Feed and Supply.";
 
 export const metadata: Metadata = {
   title,
@@ -11,7 +11,6 @@ export const metadata: Metadata = {
   keywords: [
     "animal feed near me",
     "feed store Delhi CA",
-    "feed store Denair CA",
     "poultry feed",
     "game bird feed",
     "livestock supplies",
