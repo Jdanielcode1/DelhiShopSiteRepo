@@ -16,9 +16,9 @@ export function Hero() {
         aria-hidden="true"
       />
 
-      <Container className="relative z-10 py-32 text-center md:py-40">
-        <div className="mx-auto max-w-4xl">
-          <div className="mb-6 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-sm uppercase tracking-[0.2em] text-charcoal animate-fade-in md:text-base">
+      <Container className="relative z-10 grid items-center gap-10 py-20 md:grid-cols-2 md:gap-14 md:py-28 lg:gap-20">
+        <div className="max-w-xl text-center md:text-left">
+          <div className="mb-6 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-sm uppercase tracking-[0.2em] text-charcoal animate-fade-in md:justify-start md:text-base">
             <span>{t.welcomeTo}</span>
             <span className="whitespace-nowrap">Delhi Feed and Supply</span>
           </div>
@@ -31,12 +31,12 @@ export function Hero() {
             {locale === "es" ? businessInfo.taglineEs : businessInfo.tagline}
           </Heading>
 
-          <p className="mx-auto mb-10 max-w-2xl text-lg text-charcoal-light animate-fade-in-up delay-100 md:text-xl">
+          <p className="mb-8 max-w-2xl text-lg text-charcoal-light animate-fade-in-up delay-100 md:text-xl">
             {t.heroDescription}
           </p>
         </div>
 
-        <div className="mx-auto max-w-2xl text-left animate-fade-in-up delay-200">
+        <div className="w-full text-left animate-fade-in-up delay-200">
           <article className="flex flex-col overflow-hidden rounded-sm border border-cream/20 bg-charcoal/70 shadow-2xl">
             <Image
               src="/images/delhifrontnew.png"
@@ -46,7 +46,7 @@ export function Hero() {
               priority
               quality={85}
               sizes="(min-width: 768px) 50vw, 100vw"
-              className="h-auto w-full"
+              className="aspect-[4/3] w-full object-cover"
             />
             <div className="flex flex-1 flex-col p-5 sm:flex-row sm:items-center sm:justify-between sm:gap-5">
               <div className="mb-4 sm:mb-0">
